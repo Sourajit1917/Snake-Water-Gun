@@ -1,3 +1,10 @@
+
+# RULES:
+# Snake 🐍 drinks Water 💧 → Snake wins
+# Water 💧 douses Gun 🔫 → Water wins
+# Gun 🔫 kills Snake 🐍 → Gun wins
+# If both pick the same, it’s a draw!
+
 import random
 print("Press s or S for Snake")
 print("Press w or W for Water")
@@ -38,4 +45,5 @@ else:
                 print("You Win!!")
             
         
+
         
